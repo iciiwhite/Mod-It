@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 54" width="1200" height="54">
+  <style>
+    .band { fill: #FF2E00; }
+    .ticker {
+      font-family: 'Space Grotesk', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: 3px;
+      fill: #050505;
+    }
+    @keyframes scrollLeft {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-1400px); }
+    }
+    .track { animation: scrollLeft 18s linear infinite; }
+  </style>
+  <rect width="1200" height="54" class="band" />
+  <g class="track">
+    <text x="0" y="33" textLength="1360" lengthAdjust="spacing" class="ticker">WINDOWS NATIVE  /  APK SERVICE  /  SDK MANAGER  /  SOURCE MAKER  /  PROCESS RUNNER  /  TOOL PATHS  /</text>
+    <text x="1400" y="33" textLength="1360" lengthAdjust="spacing" class="ticker">WINDOWS NATIVE  /  APK SERVICE  /  SDK MANAGER  /  SOURCE MAKER  /  PROCESS RUNNER  /  TOOL PATHS  /</text>
+  </g>
+</svg>
