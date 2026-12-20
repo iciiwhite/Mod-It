@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="1200" height="460">
+  <style>
+    .bg { fill: #050505; }
+    .grid { stroke: #141414; stroke-width: 1; }
+    .border { fill: none; stroke: #222222; stroke-width: 1.5; }
+    .grotesk { font-family: 'Space Grotesk', 'Neue Haas Grotesk Display Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace; }
+    .title { font-size: 162px; font-weight: 800; letter-spacing: -6px; fill: #FFFFFF; }
+    .subtitle { font-size: 22px; font-weight: 400; letter-spacing: -0.3px; fill: #D4D4D4; }
+    .meta { font-size: 11px; font-weight: 500; letter-spacing: 2px; fill: #737373; }
+    .meta-light { font-size: 11px; font-weight: 600; letter-spacing: 2px; fill: #FFFFFF; }
+    .accent { fill: #FF2E00; }
+    .accent-stroke { stroke: #FF2E00; }
+
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.3; transform: scale(0.82); }
+    }
+    @keyframes scanLine {
+      0% { transform: translateX(-240px); opacity: 0; }
+      15% { opacity: 1; }
+      85% { opacity: 1; }
+      100% { transform: translateX(1220px); opacity: 0; }
+    }
+    @keyframes barGrow {
+      0%, 100% { transform: scaleY(0.32); }
+      50% { transform: scaleY(1); }
+    }
+    @keyframes riseIn {
+      0% { opacity: 0; transform: translateY(16px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes slideRule {
+      0% { stroke-dashoffset: 1120; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes spinCross {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(90deg); }
+    }
+    .pulse-dot { transform-origin: 50px 44px; animation: pulseDot 2.2s ease-in-out infinite; }
+    .scan-beam { animation: scanLine 5.5s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+    .rise-1 { animation: riseIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) both; }
+    .rise-2 { animation: riseIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.14s both; }
+    .draw-line { stroke-dasharray: 1120; animation: slideRule 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+    .b1 { transform-origin: 0 36px; animation: barGrow 1.4s ease-in-out 0.0s infinite; }
+    .b2 { transform-origin: 0 36px; animation: barGrow 1.4s ease-in-out 0.2s infinite; }
+    .b3 { transform-origin: 0 36px; animation: barGrow 1.4s ease-in-out 0.4s infinite; }
+    .b4 { transform-origin: 0 36px; animation: barGrow 1.4s ease-in-out 0.6s infinite; }
+    .b5 { transform-origin: 0 36px; animation: barGrow 1.4s ease-in-out 0.8s infinite; }
+    .b6 { transform-origin: 0 36px; animation: barGrow 1.4s ease-in-out 1.0s infinite; }
+    .cross-spin { transform-origin: 1138px 136px; animation: spinCross 8s cubic-bezier(0.65, 0, 0.35, 1) infinite; }
+  </style>
+
+  <defs>
+    <clipPath id="hero-clip">
+      <rect x="0" y="0" width="1200" height="460" />
+    </clipPath>
+    <linearGradient id="beam-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF2E00" stop-opacity="0" />
+      <stop offset="60%" stop-color="#FF2E00" stop-opacity="1" />
+      <stop offset="100%" stop-color="#FF2E00" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#hero-clip)">
+    <rect width="1200" height="460" class="bg" />
+
+    <line x1="200" y1="0" x2="200" y2="460" class="grid" />
+    <line x1="400" y1="0" x2="400" y2="460" class="grid" />
+    <line x1="600" y1="0" x2="600" y2="460" class="grid" />
+    <line x1="800" y1="0" x2="800" y2="460" class="grid" />
+    <line x1="1000" y1="0" x2="1000" y2="460" class="grid" />
+
+    <circle cx="50" cy="44" r="4.5" class="accent pulse-dot" />
+    <text x="66" y="48" class="mono meta-light">SYS / MOD-IT</text>
+    <text x="220" y="48" class="mono meta">ANDROID REVERSE ENGINEERING</text>
+    <text x="620" y="48" class="mono meta">PLATFORM: WINDOWS</text>
+    <text x="1156" y="48" text-anchor="end" class="mono meta-light">ICIIWHITE / 2026</text>
+
+    <line x1="40" y1="76" x2="1160" y2="76" stroke="#222222" stroke-width="1" />
+    <rect x="0" y="75" width="220" height="2" fill="url(#beam-grad)" class="scan-beam" />
+
+    <g class="cross-spin">
+      <line x1="1120" y1="136" x2="1156" y2="136" stroke="#404040" stroke-width="1.5" />
+      <line x1="1138" y1="118" x2="1138" y2="154" stroke="#404040" stroke-width="1.5" />
+    </g>
+
+    <g class="rise-1">
+      <text x="38" y="256" class="grotesk title">MOD<tspan fill="#FF2E00">—</tspan>IT<tspan fill="#FF2E00">.</tspan></text>
+    </g>
+
+    <line x1="40" y1="296" x2="1160" y2="296" class="accent-stroke draw-line" stroke-width="2" />
+
+    <g class="rise-2">
+      <text x="42" y="344" class="grotesk subtitle">Android reverse engineering, engineered for Windows.</text>
+      <text x="42" y="370" class="mono meta">C# DESKTOP APPLICATION  /  APK WORKFLOW  /  SDK &amp; TOOLCHAIN ORCHESTRATION</text>
+    </g>
+
+    <g transform="translate(1062, 326)">
+      <rect x="0" y="0" width="8" height="36" class="accent b1" />
+      <rect x="16" y="0" width="8" height="36" fill="#FFFFFF" class="b2" />
+      <rect x="32" y="0" width="8" height="36" fill="#3F3F3F" class="b3" />
+      <rect x="48" y="0" width="8" height="36" class="accent b4" />
+      <rect x="64" y="0" width="8" height="36" fill="#FFFFFF" class="b5" />
+      <rect x="80" y="0" width="8" height="36" fill="#3F3F3F" class="b6" />
+    </g>
+
+    <line x1="40" y1="404" x2="1160" y2="404" stroke="#222222" stroke-width="1" />
+    <text x="42" y="434" class="mono meta-light">01</text>
+    <text x="66" y="434" class="mono meta">OVERVIEW</text>
+    <text x="220" y="434" class="mono meta-light">02</text>
+    <text x="244" y="434" class="mono meta">ARCHITECTURE</text>
+    <text x="440" y="434" class="mono meta-light">03</text>
+    <text x="464" y="434" class="mono meta">MODULES</text>
+    <text x="620" y="434" class="mono meta-light">04</text>
+    <text x="644" y="434" class="mono meta">BUILD</text>
+    <text x="1156" y="434" text-anchor="end" class="mono meta">FIG. 00 — PRIMARY SPEC</text>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="458.5" class="border" />
+  </g>
+</svg>
